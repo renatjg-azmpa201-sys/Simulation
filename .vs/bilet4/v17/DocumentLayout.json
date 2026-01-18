@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\bilet4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\bilet4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\viewmodels\\uiviewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\viewmodels\\uiviewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\models\\profession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\models\\profession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|c:\\users\\vivex\\desktop\\simulation\\bilet4\\bilet4\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BF259BE-2D98-46C0-9705-731FC4C1C6C3}|bilet4\\bilet4.csproj|solutionrelative:bilet4\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "bilet4\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "bilet4\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAwwFsBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T18:57:56.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "bilet4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "bilet4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkCAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-18T18:57:24.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "bilet4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "bilet4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:01:26.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "bilet4\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "bilet4\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-18T17:58:12.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Program.cs",
+              "RelativeDocumentMoniker": "bilet4\\Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Program.cs",
+              "RelativeToolTip": "bilet4\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T21:34:40.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "bilet4\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "bilet4\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T08:54:04.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bilet4.csproj",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\bilet4.csproj",
+              "RelativeDocumentMoniker": "bilet4\\bilet4.csproj",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\bilet4.csproj",
+              "RelativeToolTip": "bilet4\\bilet4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-17T08:44:47.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\ViewModels\\UIViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "bilet4\\ViewModels\\UIViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\ViewModels\\UIViewModels\\HomeVM.cs",
+              "RelativeToolTip": "bilet4\\ViewModels\\UIViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T08:45:52.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "bilet4\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "bilet4\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T01:56:40.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Profession.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Models\\Profession.cs",
+              "RelativeDocumentMoniker": "bilet4\\Models\\Profession.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Models\\Profession.cs",
+              "RelativeToolTip": "bilet4\\Models\\Profession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:09:49.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "bilet4\\Models\\Team.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Models\\Team.cs",
+              "RelativeToolTip": "bilet4\\Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T00:09:42.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "bilet4\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\Simulation\\bilet4\\bilet4\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "bilet4\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwDAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-16T23:32:38.645Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
